@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "armorkey",
+  "version": "${version}",
+  "name": "Armor Key",
+  "description": "B: giyili her seyi cikar, H: hepsini geri giy.",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.armorkey.ArmorKeyMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
